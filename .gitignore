@@ -1,0 +1,12 @@
+# Local and generated files
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+.aws-sam/
+
+# Your own deployment settings and keys: never commit these
+samconfig.toml
+.env
+.env.*
+!.env.example

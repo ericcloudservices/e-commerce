@@ -1,0 +1,16 @@
+# Copy to samconfig.toml (git-ignored) and fill in your own values, or just run `sam deploy --guided`,
+# which writes this file for you. See docs/DEPLOY.md, step 5.
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "mystore"
+resolve_s3 = true
+s3_prefix = "mystore"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "NotificationEmail=\"owner@example.com\" SesDomain=\"example.store\" SenderEmail=\"orders@example.store\" AuthDomainPrefix=\"mystore-login\" ManagedLogin=\"true\" DomainName=\"example.store\" CertificateArn=\"arn:aws:acm:us-east-1:111111111111:certificate/REPLACE-ME\" IncludeWww=\"true\" HostedZoneId=\"\" CognitoUseSes=\"false\" CustomMailFrom=\"false\" ReservedConcurrency=\"0\""
+image_repositories = []
+disable_rollback = false
+
+[default.global.parameters]
+region = "us-west-1"

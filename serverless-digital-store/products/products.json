@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Example product",
+      "description": "Replace this with your own product.",
+      "price": 5,
+      "image": "",
+      "file": "example.zip",
+      "active": false
+    }
+  ]
+}
